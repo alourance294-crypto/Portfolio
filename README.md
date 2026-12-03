@@ -266,12 +266,6 @@ Breaking the work into short sprints kept us focused on clear weekly goals inste
 
 ### Agile Logbook: Evidence
 
-**📄 Download the Original Agile Logbook PDFs:**
-*   [View Week 1 Logbook (14 - 17 July)](./Logbook_Week1.pdf)
-*   [View Week 2 Logbook (21 - 24 July)](./Logbook_Week2.pdf)
-*   [View Week 3 Logbook (28 - 31 July)](./Logbook_Week3_July28-31.pdf)
-*   [View Week 4 Logbook (4 - 7 August)](./Logbook_Week4_Aug4-7.pdf)
-*   [View Week 5 Logbook (20 - 23 October)](./Logbook_Week5_Oct20-23.pdf)
 
 *(The text below is a summary of the daily standups from the PDF files above)*
 
