@@ -267,8 +267,6 @@ Breaking the work into short sprints kept us focused on clear weekly goals inste
 ### Agile Logbook: Evidence
 
 
-*(The text below is a summary of the daily standups from the PDF files above)*
-
 #### Week 1: Presentation Preparation & Initial Pitch (14 – 17 July 2026)
 
 **Tuesday, 14 July 2026**  
